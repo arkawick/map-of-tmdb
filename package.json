@@ -1,0 +1,54 @@
+{
+  "name": "map-of-everything",
+  "version": "1.0.0",
+  "description": "Interactive map of movies and TV shows based on viewer similarity using TMDB data",
+  "main": "index.js",
+  "scripts": {
+    "collect": "node scripts/collect-data-recommendations.js",
+    "compute": "node scripts/compute-similarity-recommendations.js",
+    "layout": "node scripts/generate-layout.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "collect:metadata": "node scripts/collect-data-metadata.js",
+    "compute:metadata": "node scripts/compute-similarity-metadata.js",
+    "collect:old": "node scripts/collect-data.js",
+    "compute:old": "node scripts/compute-similarity.js",
+    "collect:tmdb": "node scripts/collect-data-tmdb.js",
+    "compute:tmdb": "node scripts/compute-similarity-tmdb.js",
+    "layout:tmdb": "node scripts/generate-layout-hierarchical.js",
+    "check:tmdb": "node scripts/check-data-tmdb.js",
+    "pipeline:tmdb": "npm run collect:tmdb && npm run compute:tmdb && npm run layout:tmdb",
+    "copy:tmdb": "node -e \"require('fs').copyFileSync('data/processed/layout.compact.json', 'public/data/processed/layout.compact.json')\"",
+    "full:tmdb": "npm run pipeline:tmdb && npm run copy:tmdb && npm run dev"
+  },
+  "keywords": [
+    "movies",
+    "tv-shows",
+    "tmdb",
+    "visualization",
+    "graph",
+    "webgl",
+    "interactive-map",
+    "recommendations"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "d3-force": "^3.0.0",
+    "d3-force-reuse": "^1.0.1",
+    "dotenv": "^16.3.1",
+    "graphology": "^0.25.4",
+    "graphology-communities-louvain": "^2.0.2",
+    "graphology-layout-forceatlas2": "^0.10.1",
+    "lodash": "^4.17.21",
+    "pixi-viewport": "^6.0.3",
+    "pixi.js": "^8.14.3",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}

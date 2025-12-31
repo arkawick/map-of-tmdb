@@ -1,0 +1,1520 @@
+{
+  "0": {
+    "size": 2,
+    "movies": 2,
+    "tvShows": 0,
+    "avgPopularity": 280.84274999999997,
+    "topGenres": [
+      {
+        "genre": "Science Fiction",
+        "count": 2,
+        "percentage": 100
+      },
+      {
+        "genre": "Adventure",
+        "count": 2,
+        "percentage": 100
+      },
+      {
+        "genre": "Fantasy",
+        "count": 1,
+        "percentage": 50
+      }
+    ]
+  },
+  "1": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 437.2846,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "2": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 390.0414,
+    "topGenres": [
+      {
+        "genre": "Animation",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Adventure",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "3": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 320.7103,
+    "topGenres": [
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "4": {
+    "size": 41,
+    "movies": 41,
+    "tvShows": 0,
+    "avgPopularity": 94.63049512195123,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 26,
+        "percentage": 63
+      },
+      {
+        "genre": "Adventure",
+        "count": 16,
+        "percentage": 39
+      },
+      {
+        "genre": "Thriller",
+        "count": 15,
+        "percentage": 37
+      }
+    ]
+  },
+  "5": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 242.083,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Crime",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "6": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 225.1994,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Mystery",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "7": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 218.5662,
+    "topGenres": [
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Crime",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Mystery",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "8": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 155.7039,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "War",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "9": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 127.0704,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "10": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 110.2692,
+    "topGenres": [
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Mystery",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "11": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 112.5442,
+    "topGenres": [
+      {
+        "genre": "Adventure",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "12": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 112.1334,
+    "topGenres": [
+      {
+        "genre": "Science Fiction",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "13": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 108.5847,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Science Fiction",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "14": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 107.7163,
+    "topGenres": [
+      {
+        "genre": "Mystery",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "15": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 104.4136,
+    "topGenres": [
+      {
+        "genre": "Fantasy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Adventure",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Romance",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "16": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 95.4194,
+    "topGenres": [
+      {
+        "genre": "Romance",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "17": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 93.4206,
+    "topGenres": [
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "18": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 90.2748,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "19": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 87.8125,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "20": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 83.9621,
+    "topGenres": [
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Fantasy",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "21": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 81.34,
+    "topGenres": [
+      {
+        "genre": "History",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "22": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 79.1696,
+    "topGenres": [
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "23": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 74.6006,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Fantasy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "24": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 72.8206,
+    "topGenres": [
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Mystery",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "25": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 72.4483,
+    "topGenres": [
+      {
+        "genre": "Animation",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Adventure",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Family",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "26": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 71.462,
+    "topGenres": [
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Mystery",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "27": {
+    "size": 2,
+    "movies": 2,
+    "tvShows": 0,
+    "avgPopularity": 59.78705000000001,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 2,
+        "percentage": 100
+      },
+      {
+        "genre": "Adventure",
+        "count": 2,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 50
+      }
+    ]
+  },
+  "28": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 66.6473,
+    "topGenres": [
+      {
+        "genre": "Animation",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Family",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "29": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 63.7846,
+    "topGenres": [
+      {
+        "genre": "Animation",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "30": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 62.1841,
+    "topGenres": [
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Fantasy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Romance",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "31": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 62.0677,
+    "topGenres": [
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Family",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Adventure",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "32": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 59.8507,
+    "topGenres": [
+      {
+        "genre": "Science Fiction",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Crime",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "33": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 59.2391,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "34": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 52.7034,
+    "topGenres": [
+      {
+        "genre": "Music",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Family",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "35": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 55.2664,
+    "topGenres": [
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Mystery",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "36": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 54.7617,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "37": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 52.0309,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Crime",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "38": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 47.0719,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "39": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 48.7212,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "40": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 45.9544,
+    "topGenres": [
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "41": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 42.4461,
+    "topGenres": [
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "42": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 43.0193,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "43": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 44.3616,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "44": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 43.2563,
+    "topGenres": [
+      {
+        "genre": "Science Fiction",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "45": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 41.4841,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Romance",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "46": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 40.3372,
+    "topGenres": [
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Romance",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "47": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 39.8435,
+    "topGenres": [
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Thriller",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "48": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 39.3623,
+    "topGenres": [
+      {
+        "genre": "Fantasy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Animation",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "49": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 38.0418,
+    "topGenres": [
+      {
+        "genre": "Action",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Family",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "50": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 37.6209,
+    "topGenres": [
+      {
+        "genre": "Crime",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Mystery",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "51": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 36.9798,
+    "topGenres": [
+      {
+        "genre": "Horror",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "52": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 36.1791,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Romance",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "53": {
+    "size": 1,
+    "movies": 1,
+    "tvShows": 0,
+    "avgPopularity": 36.1054,
+    "topGenres": [
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "History",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "54": {
+    "size": 15,
+    "movies": 0,
+    "tvShows": 15,
+    "avgPopularity": 179.1809,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 10,
+        "percentage": 67
+      },
+      {
+        "genre": "Action & Adventure",
+        "count": 6,
+        "percentage": 40
+      },
+      {
+        "genre": "Sci-Fi & Fantasy",
+        "count": 4,
+        "percentage": 27
+      }
+    ]
+  },
+  "55": {
+    "size": 9,
+    "movies": 0,
+    "tvShows": 9,
+    "avgPopularity": 105.65842222222221,
+    "topGenres": [
+      {
+        "genre": "Sci-Fi & Fantasy",
+        "count": 8,
+        "percentage": 89
+      },
+      {
+        "genre": "Drama",
+        "count": 7,
+        "percentage": 78
+      },
+      {
+        "genre": "Action & Adventure",
+        "count": 4,
+        "percentage": 44
+      }
+    ]
+  },
+  "56": {
+    "size": 13,
+    "movies": 0,
+    "tvShows": 13,
+    "avgPopularity": 100.6039923076923,
+    "topGenres": [
+      {
+        "genre": "Comedy",
+        "count": 13,
+        "percentage": 100
+      },
+      {
+        "genre": "Animation",
+        "count": 7,
+        "percentage": 54
+      },
+      {
+        "genre": "Family",
+        "count": 2,
+        "percentage": 15
+      }
+    ]
+  },
+  "57": {
+    "size": 18,
+    "movies": 0,
+    "tvShows": 18,
+    "avgPopularity": 118.08082222222222,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 17,
+        "percentage": 94
+      },
+      {
+        "genre": "Crime",
+        "count": 14,
+        "percentage": 78
+      },
+      {
+        "genre": "Mystery",
+        "count": 7,
+        "percentage": 39
+      }
+    ]
+  },
+  "58": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 174.4948,
+    "topGenres": [
+      {
+        "genre": "Action & Adventure",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "59": {
+    "size": 20,
+    "movies": 0,
+    "tvShows": 20,
+    "avgPopularity": 104.468065,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 17,
+        "percentage": 85
+      },
+      {
+        "genre": "Action & Adventure",
+        "count": 9,
+        "percentage": 45
+      },
+      {
+        "genre": "Crime",
+        "count": 9,
+        "percentage": 45
+      }
+    ]
+  },
+  "60": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 137.7291,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Action & Adventure",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "61": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 127.1169,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Sci-Fi & Fantasy",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "62": {
+    "size": 3,
+    "movies": 0,
+    "tvShows": 3,
+    "avgPopularity": 88.76476666666667,
+    "topGenres": [
+      {
+        "genre": "Animation",
+        "count": 2,
+        "percentage": 67
+      },
+      {
+        "genre": "Kids",
+        "count": 2,
+        "percentage": 67
+      },
+      {
+        "genre": "Reality",
+        "count": 1,
+        "percentage": 33
+      }
+    ]
+  },
+  "63": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 95.236,
+    "topGenres": [
+      {
+        "genre": "Animation",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Kids",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "64": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 94.7842,
+    "topGenres": [
+      {
+        "genre": "Action & Adventure",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Animation",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "65": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 93.3756,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "66": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 92.9903,
+    "topGenres": [
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Talk",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "67": {
+    "size": 3,
+    "movies": 0,
+    "tvShows": 3,
+    "avgPopularity": 78.67496666666666,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 3,
+        "percentage": 100
+      },
+      {
+        "genre": "Western",
+        "count": 1,
+        "percentage": 33
+      },
+      {
+        "genre": "Crime",
+        "count": 1,
+        "percentage": 33
+      }
+    ]
+  },
+  "68": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 92.3275,
+    "topGenres": [
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "69": {
+    "size": 5,
+    "movies": 0,
+    "tvShows": 5,
+    "avgPopularity": 75.85966,
+    "topGenres": [
+      {
+        "genre": "Animation",
+        "count": 5,
+        "percentage": 100
+      },
+      {
+        "genre": "Action & Adventure",
+        "count": 5,
+        "percentage": 100
+      },
+      {
+        "genre": "Sci-Fi & Fantasy",
+        "count": 4,
+        "percentage": 80
+      }
+    ]
+  },
+  "70": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 83.4813,
+    "topGenres": [
+      {
+        "genre": "Comedy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Reality",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "71": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 72.3243,
+    "topGenres": [
+      {
+        "genre": "Animation",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Action & Adventure",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "72": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 71.6721,
+    "topGenres": [
+      {
+        "genre": "Mystery",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Sci-Fi & Fantasy",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "73": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 71.2712,
+    "topGenres": [
+      {
+        "genre": "Crime",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Drama",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Mystery",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "74": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 68.871,
+    "topGenres": [
+      {
+        "genre": "Documentary",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  },
+  "75": {
+    "size": 1,
+    "movies": 0,
+    "tvShows": 1,
+    "avgPopularity": 66.7587,
+    "topGenres": [
+      {
+        "genre": "Action & Adventure",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Sci-Fi & Fantasy",
+        "count": 1,
+        "percentage": 100
+      },
+      {
+        "genre": "Mystery",
+        "count": 1,
+        "percentage": 100
+      }
+    ]
+  }
+}
